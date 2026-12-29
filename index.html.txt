@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى دنوشة ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at top, #26385d 0%, transparent 45%),
+    linear-gradient(145deg, #080d1d, #260d1a 55%, #101a32);
+  font-family: Tahoma, Arial, sans-serif;
+  color: white;
+}
+
+.card {
+  width: min(100%, 410px);
+  padding: 22px;
+  text-align: center;
+  border: 1px solid #a52b43;
+  border-radius: 28px;
+  background: linear-gradient(160deg, #172441, #111629);
+  box-shadow: 0 20px 60px #0009, 0 0 25px #a52b4333;
+  position: relative;
+  z-index: 2;
+}
+
+.spiderman {
+  width: 190px;
+  height: 210px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 20px;
+  border: 2px solid #a52b43;
+  box-shadow: 0 8px 25px #0008;
+}
+
+h1 {
+  color: #ff647b;
+  font-size: 25px;
+  margin: 15px 0 8px;
+}
+
+.subtitle {
+  color: #d7e3ff;
+  line-height: 1.9;
+}
+
+button {
+  margin-top: 15px;
+  padding: 14px 28px;
+  border: 0;
+  border-radius: 30px;
+  background: linear-gradient(100deg, #a51f3a, #d83d59);
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 18px #a51f3a55;
+}
+
+button:active {
+  transform: scale(.96);
+}
+
+#message {
+  display: none;
+  line-height: 2.1;
+  color: #f5f5ff;
+  animation: appear 1s ease;
+}
+
+#message.show {
+  display: block;
+}
+
+.signature {
+  color: #ff8294;
+  font-size: 19px;
+  font-weight: bold;
+  line-height: 2;
+  margin-top: 20px;
+}
+
+.cake {
+  font-size: 42px;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.confetti {
+  position: fixed;
+  top: -20px;
+  width: 9px;
+  height: 17px;
+  z-index: 5;
+  animation: fall 3.5s linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(800deg);
+    opacity: 0;
+  }
+}
+
+.floaty {
+  position: fixed;
+  bottom: -60px;
+  font-size: 32px;
+  z-index: 1;
+  animation: floatUp 7s linear forwards;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-115vh) rotate(20deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="card">
+
+  <div id="cover">
+
+    <img
+      class="spiderman"
+      src="https://commons.wikimedia.org/wiki/Special:FilePath/Spider-Man.jpg"
+      alt="Spider-Man"
+    >
+
+    <h1>دنوشة! ❤️</h1>
+
+    <p class="subtitle">
+      عندك مفاجأة صغيرة من شخص يحبك كثير 🎁
+    </p>
+
+    <button onclick="openGift()">
+      افتحي المفاجأة ❤️
+    </button>
+
+  </div>
+
+  <section id="message">
+
+    <div class="cake">🎂🎈</div>
+
+    <h1>كل عام وأنتِ بخير يا دنوشتي! ❤️</h1>
+
+    <p>
+      عيني اللي عيد ميلادها اليوم، الله يمدّ بعمرك يا رب،
+      ويجعل كل سنينك سعادة وراحة بال، وكللل عام وأنتِ
+      بخير يا أجمل من مرّ بعمري. يا رب كل سنة وأنتي معي،
+      وكل سنة نكبر سوا ونعيش أيام حلوة أكثر،
+      وما أشوف يوم بدونك. أحبك يا مستشارتي،
+      ومهما قلت ما أوفيك حقك ولا أوصف لك قد إيش
+      وجودك بحياتي يعني لي.
+
+      <br><br>
+
+      أتمنى لك سنة جديدة مليانة ضحكات وأيام حلوة،
+      وأمنيات تتحقق وحدة ورا الثانية. الله يسعد قلبك،
+      ويوفقك بكل خطوة، ويبعد عنك كل شيء يضايقك.
+      تستاهلين الفرح كله، وعسى هالسنة تكون من أجمل
+      سنين عمرك، وتبقين دايم بنفس روحك الحلوة
+      وتضحكيني، ونظل مع بعض بكل أعياد ميلادنا.
+      أحبك، وكل عام وأنتِ بخير يا أحلى دنوشة! ❤️
+    </p>
+
+    <div class="signature">
+      من معالي الوزير جيجي،<br>
+      إلى أفضل معالي مستشار ❤️
+    </div>
+
+  </section>
+
+</main>
+
+<script>
+function openGift() {
+
+  document.getElementById("cover").style.display = "none";
+
+  document.getElementById("message").classList.add("show");
+
+  // الشرائط الملونة
+  const colors = [
+    "#ff405c",
+    "#4169a9",
+    "#f5d36b",
+    "#ffffff",
+    "#e98bad",
+    "#68c7cf"
+  ];
+
+  for (let i = 0; i < 120; i++) {
+
+    const piece = document.createElement("div");
+
+    piece.className = "confetti";
+
+    piece.style.left = Math.random() * 100 + "vw";
+
+    piece.style.background =
+      colors[Math.floor(Math.random() * colors.length)];
+
+    piece.style.animationDelay = Math.random() * 1.5 + "s";
+
+    document.body.appendChild(piece);
+
+    setTimeout(() => piece.remove(), 5000);
+  }
+
+  // البالونات والقلوب
+  for (let i = 0; i < 16; i++) {
+
+    const item = document.createElement("div");
+
+    item.className = "floaty";
+
+    item.textContent = ["🎈", "❤️", "💙", "🎈"][i % 4];
+
+    item.style.left = Math.random() * 100 + "vw";
+
+    item.style.animationDelay = Math.random() * 3 + "s";
+
+    document.body.appendChild(item);
+
+    setTimeout(() => item.remove(), 8000);
+  }
+
+}
+</script>
+
+</body>
+</html>
