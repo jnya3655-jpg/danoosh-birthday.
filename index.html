@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إلى دنوشة ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Tahoma, Arial, sans-serif;
+  color: white;
+  background: radial-gradient(circle at top, #24365b, #101a32 48%, #090e1c);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 22px;
+  overflow-x: hidden;
+}
+
+.card {
+  width: min(100%, 520px);
+  text-align: center;
+  background: rgba(9,15,31,.94);
+  border: 1px solid #9b263f;
+  border-radius: 25px;
+  padding: 28px 22px;
+  box-shadow: 0 18px 55px #0008;
+  position: relative;
+  z-index: 2;
+}
+
+.spidey {
+  width: 190px;
+  height: 190px;
+  object-fit: contain;
+  margin: 0 auto 12px;
+  display: block;
+}
+
+h1 {
+  color: #ff647d;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+p {
+  font-size: 17px;
+  line-height: 2.05;
+  color: #f5eaf0;
+}
+
+.small {
+  color: #d7dced;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg,#b51e3b,#e84b66);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 14px 28px;
+  margin-top: 12px;
+  cursor: pointer;
+  box-shadow: 0 7px 22px #c22b4b55;
+}
+
+#message {
+  display: none;
+  animation: appear .8s ease;
+}
+
+.signature {
+  margin-top: 22px;
+  color: #ff9cac;
+  font-weight: bold;
+  line-height: 2;
+}
+
+.cake {
+  font-size: 42px;
+  margin: 8px;
+}
+
+@keyframes appear {
+  from {opacity:0; transform:translateY(18px)}
+  to {opacity:1; transform:translateY(0)}
+}
+
+.confetti {
+  position: fixed;
+  top: -15px;
+  width: 9px;
+  height: 14px;
+  z-index: 5;
+  animation: fall linear forwards;
+  pointer-events: none;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: .9;
+  }
+}
+
+.float {
+  position: fixed;
+  bottom: -50px;
+  font-size: 27px;
+  z-index: 1;
+  animation: rise 7s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-115vh) rotate(18deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="card">
+
+<section id="cover">
+
+<img class="spidey"
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Spider-Man.jpg"
+alt="Spider-Man">
+
+<h1>دنوشة! ❤️</h1>
+
+<p class="small">
+عندك مفاجأة صغيرة من شخص يحبك كثير 🎁
+</p>
+
+<button onclick="openGift()">
+افتحي المفاجأة ❤️
+</button>
+
+</section>
+
+<section id="message">
+
+<div class="cake">🎂🎈</div>
+
+<h1>كل عام وأنتِ بخير يا دنوشتي! ❤️</h1>
+
+<p>
+عيني اللي عيد ميلادها اليوم، الله يمدّ بعمرك يا رب،
+ويجعل كل سنينك سعادة وراحة بال، وكللل عام وأنتِ
+بخير يا أجمل من مرّ بعمري. يا رب كل سنة وأنتِ معي،
+وكل سنة نكبر سوا ونعيش أيام حلوة أكثر،
+وما أشوف يوم بدونك. أحبك يا مستشارتي،
+ومهما قلت ما أوفيك حقك ولا أوصف لك قد إيش
+وجودك بحياتي يعني لي.
+
+<br><br>
+
+أتمنى لك سنة جديدة مليانة ضحكات وأيام حلوة،
+وأمنيات تتحقق وحدة ورا الثانية. الله يسعد قلبك،
+ويوفقك بكل خطوة، ويبعد عنك كل شيء يضايقك.
+تستاهلين الفرح كله، وعسى هالسنة تكون من أجمل
+سنين عمرك، وتبقين دايم بنفس روحك الحلوة
+وتضحكيني، ونظل مع بعض بكل أعياد ميلادنا.
+أحبك، وكل عام وأنتِ بخير يا أحلى دنوشة! ❤️
+</p>
+
+<div class="signature">
+من معالي الوزير جيجي،
+<br>
+إلى أفضل معالي مستشار ❤️
+</div>
+
+</section>
+
+</main>
+
+<script>
+
+function openGift() {
+
+document.getElementById('cover').style.display = 'none';
+
+document.getElementById('message').style.display = 'block';
+
+const colors = [
+'#ff526f',
+'#263f75',
+'#ffd166',
+'#ffffff',
+'#ff9ac0',
+'#55c7c2'
+];
+
+for (let i = 0; i < 110; i++) {
+
+const c = document.createElement('i');
+
+c.className = 'confetti';
+
+c.style.left = Math.random() * 100 + 'vw';
+
+c.style.background =
+colors[Math.floor(Math.random() * colors.length)];
+
+c.style.animationDuration =
+(3 + Math.random() * 4) + 's';
+
+c.style.animationDelay =
+(Math.random() * 1.5) + 's';
+
+document.body.appendChild(c);
+
+setTimeout(() => c.remove(), 8000);
+
+}
+
+for (let i = 0; i < 18; i++) {
+
+const f = document.createElement('span');
+
+f.className = 'float';
+
+f.textContent = ['❤️','🎈','💙','✨']
+[Math.floor(Math.random() * 4)];
+
+f.style.left = Math.random() * 100 + 'vw';
+
+f.style.animationDelay = Math.random() * 4 + 's';
+
+document.body.appendChild(f);
+
+setTimeout(() => f.remove(), 11000);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
